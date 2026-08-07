@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+original_js_cache/
+*.log
+.DS_Store
